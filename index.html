@@ -1,0 +1,1212 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Guia de IA para Empreendedores - Prospera Rio</title>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&family=Open+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Open Sans', sans-serif;
+            background: #EFF1F3;
+            color: #021738;
+            line-height: 1.6;
+        }
+        
+        .container {
+            max-width: 1000px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+        
+        .header {
+            background: #FFFFFF;
+            padding: 40px 30px;
+            border-radius: 12px;
+            text-align: center;
+            margin-bottom: 30px;
+            box-shadow: 0 4px 12px rgba(9, 32, 64, 0.1);
+        }
+        
+        .logo-container {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            padding: 20px 0;
+        }
+        
+        #logoTopo {
+            display: block;
+            margin: 0 auto 15px;
+            max-width: 280px;
+            height: auto;
+        }
+        
+        .location-text {
+            color: #ECC203;
+            font-family: 'Montserrat', sans-serif;
+            font-weight: bold;
+            font-size: 20pt;
+            margin-top: 10px;
+            letter-spacing: 1px;
+        }
+        
+        h1 {
+            font-family: 'Montserrat', sans-serif;
+            font-weight: 700;
+            font-size: 32pt;
+            color: #092040;
+            margin: 20px 0 10px;
+        }
+        
+        .subtitle {
+            color: #00B7D7;
+            font-family: 'Montserrat', sans-serif;
+            font-size: 20pt;
+            font-weight: 600;
+            margin-top: 15px;
+        }
+        
+        .section {
+            background: #FFFFFF;
+            padding: 35px;
+            border-radius: 12px;
+            margin-bottom: 25px;
+            box-shadow: 0 2px 8px rgba(9, 32, 64, 0.08);
+        }
+        
+        .section-title {
+            font-family: 'Montserrat', sans-serif;
+            font-size: 28pt;
+            font-weight: 700;
+            color: #092040;
+            margin-bottom: 25px;
+            padding-bottom: 15px;
+            border-bottom: 3px solid #00B7D7;
+            display: flex;
+            align-items: center;
+            gap: 15px;
+        }
+        
+        .icon {
+            width: 40px;
+            height: 40px;
+            background: #00B7D7;
+            border-radius: 8px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: #FFFFFF;
+            flex-shrink: 0;
+        }
+        
+        .icon svg {
+            width: 24px;
+            height: 24px;
+        }
+        
+        .prompt-card {
+            background: #EFF1F3;
+            padding: 25px;
+            border-radius: 10px;
+            margin-bottom: 25px;
+            border-left: 5px solid #00B7D7;
+        }
+        
+        .prompt-title {
+            font-family: 'Montserrat', sans-serif;
+            font-size: 20pt;
+            font-weight: 600;
+            color: #092040;
+            margin-bottom: 15px;
+        }
+        
+        .prompt-text {
+            background: #FFFFFF;
+            padding: 20px;
+            border-radius: 8px;
+            font-family: 'Open Sans', sans-serif;
+            font-size: 14pt;
+            line-height: 1.8;
+            margin-top: 12px;
+            white-space: pre-wrap;
+            word-wrap: break-word;
+            color: #021738;
+            text-align: justify;
+        }
+        
+        .copy-btn {
+            background: #ECC203;
+            color: #021738;
+            border: none;
+            padding: 12px 25px;
+            border-radius: 8px;
+            cursor: pointer;
+            margin-top: 12px;
+            font-family: 'Montserrat', sans-serif;
+            font-size: 14pt;
+            font-weight: 600;
+            transition: all 0.3s;
+        }
+        
+        .copy-btn:hover {
+            background: #092040;
+            color: #FFFFFF;
+            transform: translateY(-2px);
+        }
+        
+        .tip-box {
+            background: #FFFFFF;
+            border-left: 5px solid #ECC203;
+            padding: 20px;
+            border-radius: 8px;
+            margin: 20px 0;
+        }
+        
+        .tip-title {
+            font-family: 'Montserrat', sans-serif;
+            font-weight: 700;
+            color: #092040;
+            margin-bottom: 10px;
+            font-size: 18pt;
+        }
+        
+        .example {
+            background: #E3F7FB;
+            border-left: 5px solid #00B7D7;
+            padding: 20px;
+            border-radius: 8px;
+            margin: 20px 0;
+        }
+        
+        .footer {
+            text-align: center;
+            color: #092040;
+            padding: 30px;
+            margin-top: 30px;
+            background: #FFFFFF;
+            border-radius: 12px;
+        }
+        
+        .step-number {
+            background: #00B7D7;
+            color: #FFFFFF;
+            width: 40px;
+            height: 40px;
+            border-radius: 50%;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: bold;
+            margin-right: 12px;
+            font-family: 'Montserrat', sans-serif;
+        }
+        
+        .nav-buttons {
+            display: flex;
+            gap: 15px;
+            flex-wrap: wrap;
+            margin-bottom: 25px;
+        }
+        
+        .nav-btn {
+            background: #FFFFFF;
+            border: 2px solid #00B7D7;
+            color: #092040;
+            padding: 14px 28px;
+            border-radius: 8px;
+            cursor: pointer;
+            font-family: 'Montserrat', sans-serif;
+            font-size: 14pt;
+            font-weight: 600;
+            transition: all 0.3s;
+            flex: 1;
+            min-width: 180px;
+        }
+        
+        .nav-btn:hover {
+            background: #00B7D7;
+            color: #FFFFFF;
+            transform: translateY(-2px);
+        }
+        
+        .install-step {
+            background: #FFFFFF;
+            padding: 20px;
+            border-radius: 8px;
+            margin-bottom: 20px;
+            border-left: 4px solid #092040;
+        }
+        
+        .install-step h4 {
+            font-family: 'Montserrat', sans-serif;
+            color: #092040;
+            font-size: 16pt;
+            margin-bottom: 10px;
+        }
+        
+        .tool-feature {
+            background: #E3F7FB;
+            padding: 15px;
+            border-radius: 6px;
+            margin: 10px 0;
+        }
+        
+        .tool-feature-title {
+            font-family: 'Montserrat', sans-serif;
+            font-weight: 600;
+            color: #092040;
+            margin-bottom: 8px;
+        }
+        
+        p, li {
+            text-align: left;
+        }
+        
+        @media (max-width: 768px) {
+            .container {
+                padding: 15px;
+            }
+            
+            .section {
+                padding: 25px 20px;
+            }
+            
+            h1 {
+                font-size: 24pt;
+            }
+            
+            .section-title {
+                font-size: 22pt;
+            }
+            
+            .prompt-text {
+                font-size: 12pt;
+            }
+            
+            #logoTopo {
+                max-width: 200px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <div class="logo-container">
+                <img id="logoTopo" 
+                     src="https://lh3.googleusercontent.com/d/1x5sNkC9vd7CI78y0xdkWvgoadxPEMcIf=w800" 
+                     alt="Prospera Rio — Logomarca"
+                />
+                <div class="location-text">MARÉ · JACAREZINHO</div>
+            </div>
+            <h1>Guia Completo de IA para Empreendedores</h1>
+            <p class="subtitle">Trabalhe 2 horas e produza como se fossem 10</p>
+        </div>
+
+        <div class="nav-buttons">
+            <button class="nav-btn" onclick="scrollToSection('inicio')">Início</button>
+            <button class="nav-btn" onclick="scrollToSection('instalacao')">Instalação</button>
+            <button class="nav-btn" onclick="scrollToSection('posts')">Posts Instagram</button>
+            <button class="nav-btn" onclick="scrollToSection('imagens')">Criar Imagens</button>
+            <button class="nav-btn" onclick="scrollToSection('vendas')">Textos de Venda</button>
+            <button class="nav-btn" onclick="scrollToSection('atendimento')">Atendimento</button>
+        </div>
+
+        <div id="inicio" class="section">
+            <h2 class="section-title">
+                <div class="icon">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <polygon points="5 3 19 12 5 21 5 3"></polygon>
+                    </svg>
+                </div>
+                Bem-vindo
+            </h2>
+            <p style="font-size: 18pt; margin-bottom: 20px; font-family: 'Open Sans', sans-serif;">Este guia foi desenvolvido especialmente para você, empreendedor da Maré e Jacarezinho, que deseja usar a Inteligência Artificial para alavancar seu negócio.</p>
+            
+            <div class="tip-box">
+                <div class="tip-title">Como usar este guia:</div>
+                <p style="font-size: 16pt; line-height: 1.8;">
+                    <strong>1.</strong> Escolha o tipo de conteúdo que precisa criar<br>
+                    <strong>2.</strong> Copie o prompt (comando) pronto<br>
+                    <strong>3.</strong> Cole no ChatGPT ou Gemini<br>
+                    <strong>4.</strong> Personalize com informações do seu negócio<br>
+                    <strong>5.</strong> Veja a mágica acontecer na hora<br>
+                    <strong>6.</strong> Revise e publique
+                </p>
+            </div>
+
+            <div class="example">
+                <strong style="font-family: 'Montserrat', sans-serif; font-size: 18pt;">Oficina 100% Prática</strong><br><br>
+                <p style="font-size: 16pt;">
+                Nesta oficina, você vai criar conteúdo profissional em tempo real. Cada participante sairá com posts prontos, imagens geradas por IA e descrições de produtos otimizadas para vender mais. Prepare-se para ver seus resultados instantaneamente.
+                </p>
+            </div>
+        </div>
+
+        <div id="instalacao" class="section">
+            <h2 class="section-title">
+                <div class="icon">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <circle cx="12" cy="12" r="3"></circle>
+                        <path d="M12 1v6m0 6v6m5.2-13.2 4.2-4.2M7 7l4.2 4.2M1 12h6m6 0h6M7 17l4.2-4.2m5.6 5.6 4.2 4.2"></path>
+                    </svg>
+                </div>
+                Instalação e Configuração das Ferramentas
+            </h2>
+            
+            <div class="install-step">
+                <h4><span class="step-number">1</span>Como acessar o ChatGPT</h4>
+                <p style="margin-bottom: 15px; font-size: 16pt;"><strong>Passo a passo:</strong></p>
+                <p style="font-size: 16pt; line-height: 1.8;">
+                    • Acesse: <strong>chat.openai.com</strong><br>
+                    • Clique em "Sign up" (Criar conta)<br>
+                    • Cadastre-se com seu e-mail, conta Google ou Apple<br>
+                    • Confirme seu e-mail<br>
+                    • Pronto! Você já pode usar o ChatGPT gratuitamente
+                </p>
+                
+                <div class="tool-feature">
+                    <div class="tool-feature-title">O que o ChatGPT faz:</div>
+                    <p style="font-size: 16pt;">O ChatGPT é uma inteligência artificial de conversação que pode criar textos, responder perguntas, gerar ideias e muito mais. Você conversa com ele como se fosse uma pessoa, fazendo perguntas e pedidos.</p>
+                </div>
+
+                <div class="tool-feature">
+                    <div class="tool-feature-title">Recurso: Gerador de Imagens DALL-E</div>
+                    <p style="font-size: 16pt;"><strong>O que é:</strong> DALL-E é o sistema de geração de imagens integrado ao ChatGPT, desenvolvido pela OpenAI.<br><br>
+                    <strong>O que faz:</strong> Cria imagens profissionais do zero a partir de descrições em texto. Você descreve o que quer e a IA desenha para você.<br><br>
+                    <strong>Como usar:</strong> No ChatGPT, escreva "Crie uma imagem de..." e descreva o que você quer. Por exemplo: "Crie uma imagem de um prato de marmita saudável com frango e legumes".<br><br>
+                    <strong>Limites:</strong> Usuários gratuitos têm limite de imagens por dia. Para uso ilimitado, é necessário o plano pago (ChatGPT Plus - US$ 20/mês).<br><br>
+                    <strong>Quando usar:</strong> Ideal para criar imagens de produtos, cenários, mockups e ilustrações personalizadas para suas redes sociais e materiais de marketing.</p>
+                </div>
+            </div>
+
+            <div class="install-step">
+                <h4><span class="step-number">2</span>Personalização do ChatGPT</h4>
+                <p style="font-size: 16pt; line-height: 1.8; margin-top: 15px;">
+                    • Clique no seu nome no canto inferior esquerdo<br>
+                    • Selecione "Customize ChatGPT" ou "Personalizar"<br>
+                    • Preencha informações sobre você e seu negócio:<br>
+                    &nbsp;&nbsp;&nbsp;- Tipo de negócio (marmitaria, loja de roupas, etc.)<br>
+                    &nbsp;&nbsp;&nbsp;- Tom de voz desejado (formal, informal, amigável)<br>
+                    &nbsp;&nbsp;&nbsp;- Seu público-alvo<br>
+                    • Salve as configurações
+                </p>
+                <p style="margin-top: 15px; font-size: 16pt; background: #E3F7FB; padding: 15px; border-radius: 6px;">
+                    <strong>Por que personalizar?</strong> Quando você personaliza, o ChatGPT já conhece seu contexto e gera respostas mais adequadas ao seu negócio automaticamente.
+                </p>
+            </div>
+
+            <div class="install-step">
+                <h4><span class="step-number">3</span>Como acessar o Google Gemini</h4>
+                <p style="margin-bottom: 15px; font-size: 16pt;"><strong>Passo a passo:</strong></p>
+                <p style="font-size: 16pt; line-height: 1.8;">
+                    • Acesse: <strong>gemini.google.com</strong><br>
+                    • Faça login com sua conta Google (Gmail)<br>
+                    • Se não tiver conta Google, crie uma gratuitamente<br>
+                    • Aceite os termos de uso<br>
+                    • Comece a usar imediatamente
+                </p>
+                
+                <div class="tool-feature">
+                    <div class="tool-feature-title">O que o Gemini faz:</div>
+                    <p style="font-size: 16pt;">O Gemini é a IA do Google. Além de criar textos e responder perguntas, ele tem acesso a informações atualizadas da web e pode pesquisar dados em tempo real. É excelente para pesquisas de mercado e tendências.</p>
+                </div>
+
+                <div class="tool-feature">
+                    <div class="tool-feature-title">Recurso: Gerador de Imagens Imagen</div>
+                    <p style="font-size: 16pt;"><strong>O que é:</strong> Imagen é o sistema de geração de imagens integrado ao Gemini, desenvolvido pelo Google.<br><br>
+                    <strong>O que faz:</strong> Cria imagens a partir de descrições em texto, com alta qualidade e realismo. Funciona de forma similar ao DALL-E, mas dentro do ecossistema Google.<br><br>
+                    <strong>Como usar:</strong> Digite no Gemini: "Gere uma imagem de..." e descreva. Exemplo: "Gere uma imagem de uma loja de roupas moderna e aconchegante".<br><br>
+                    <strong>Limites:</strong> Disponível gratuitamente com algumas limitações de uso. Para acesso mais amplo, existe o Gemini Advanced (incluso no Google One AI Premium).<br><br>
+                    <strong>Quando usar:</strong> Perfeito para criar imagens de produtos, ambientes comerciais, mockups e conteúdo visual para posts e anúncios.</p>
+                </div>
+            </div>
+
+            <div class="install-step">
+                <h4><span class="step-number">4</span>Recurso Adicional: Nano Banana (Geração de Imagens no Gemini)</h4>
+                
+                <div class="tool-feature">
+                    <div class="tool-feature-title">O que é:</div>
+                    <p style="font-size: 16pt;">Nano Banana é uma funcionalidade de geração rápida de imagens disponível no ecossistema Gemini, otimizada para criar visuais de forma ágil e direta.</p>
+                </div>
+
+                <div class="tool-feature">
+                    <div class="tool-feature-title">O que faz:</div>
+                    <p style="font-size: 16pt;">Gera imagens com foco em velocidade e praticidade, ideal para testes rápidos de conceitos visuais, protótipos de posts e criação de conteúdo em larga escala.</p>
+                </div>
+
+                <div class="tool-feature">
+                    <div class="tool-feature-title">Como usar:</div>
+                    <p style="font-size: 16pt;">No Gemini, ao solicitar geração de imagens, você pode especificar que deseja um resultado mais rápido e direto. Digite sua descrição da imagem de forma objetiva, escolha o estilo desejado quando disponível, e a imagem será gerada em segundos.</p>
+                </div>
+
+                <div class="tool-feature">
+                    <div class="tool-feature-title">Limites:</div>
+                    <p style="font-size: 16pt;">Mesmas limitações do Imagen no Gemini. Usuários gratuitos têm um número limitado de gerações por dia. Para uso profissional intenso, considere o plano Gemini Advanced.</p>
+                </div>
+
+                <div class="tool-feature">
+                    <div class="tool-feature-title">Quando usar:</div>
+                    <p style="font-size: 16pt;">Use quando precisar criar múltiplas variações de imagens rapidamente, testar diferentes conceitos visuais para posts, ou gerar conteúdo visual em volume para planejamento de conteúdo semanal ou mensal.</p>
+                </div>
+            </div>
+
+            <div class="tip-box">
+                <div class="tip-title">Qual ferramenta usar?</div>
+                <p style="font-size: 16pt; line-height: 1.8;">
+                    <strong>ChatGPT:</strong> Melhor para textos criativos, posts, legendas, roteiros.<br><br>
+                    <strong>Gemini:</strong> Melhor para pesquisas, análise de mercado, dados atualizados.<br><br>
+                    <strong>Dica:</strong> Use ambos! Muitas vezes um complementa o outro. Você pode pedir ao ChatGPT para criar um post e ao Gemini para pesquisar tendências do seu mercado.
+                </p>
+            </div>
+        </div>
+
+        <div id="posts" class="section">
+            <h2 class="section-title">
+                <div class="icon">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <rect x="5" y="2" width="14" height="20" rx="2" ry="2"></rect>
+                        <line x1="12" y1="18" x2="12.01" y2="18"></line>
+                    </svg>
+                </div>
+                Prompts Profissionais para Posts de Instagram
+            </h2>
+            
+            <div class="prompt-card">
+                <div class="prompt-title"><span class="step-number">1</span>Post de Lançamento de Produto ou Serviço</div>
+                <div class="prompt-text">Atue como especialista em marketing digital e copywriting para Instagram.
+
+Crie um post de lançamento que gere desejo e urgência para o seguinte produto/serviço:
+
+INFORMAÇÕES DO PRODUTO:
+- Nome do produto/serviço: [PREENCHA]
+- Categoria: [PREENCHA - ex: marmita fitness, roupas femininas, serviço de beleza]
+- Principal benefício: [PREENCHA - o que resolve para o cliente]
+- Diferencial competitivo: [PREENCHA - o que te torna único no mercado]
+- Preço ou oferta: [PREENCHA]
+- Prazo da oferta: [PREENCHA ou escreva "não se aplica"]
+- Forma de contato: [PREENCHA - WhatsApp, DM, link]
+
+ESTRUTURA DESEJADA:
+- Gancho inicial forte (primeira linha que prende atenção)
+- Apresentação do produto com foco em benefícios emocionais
+- Prova social ou elemento de credibilidade
+- Call to action claro e direto
+- 8-10 hashtags estratégicas (mix de grandes, médias e nicho)
+
+Tom: profissional mas acessível
+Tamanho: 4-5 parágrafos curtos (80-120 palavras)
+Formato: quebras de linha estratégicas para facilitar leitura no mobile</div>
+                <button class="copy-btn" onclick="copyPrompt(this)">Copiar Prompt</button>
+                
+                <div class="example" style="margin-top: 15px;">
+                    <strong>Exemplo de preenchimento:</strong><br><br>
+                    <em>- Produto: Marmita proteica de frango com batata doce<br>
+                    - Categoria: Alimentação saudável<br>
+                    - Principal benefício: Economia de tempo + alimentação equilibrada<br>
+                    - Diferencial: Preparadas por nutricionista + ingredientes da região<br>
+                    - Preço: R$ 15,00 (combo 5 marmitas R$ 65,00)<br>
+                    - Prazo: Promoção válida até domingo<br>
+                    - Contato: WhatsApp (21) 9xxxx-xxxx</em>
+                </div>
+            </div>
+
+            <div class="prompt-card">
+                <div class="prompt-title"><span class="step-number">2</span>Post com Depoimento de Cliente (Prova Social)</div>
+                <div class="prompt-text">Atue como redator publicitário especializado em storytelling e conversão.
+
+Transforme este depoimento de cliente em um post de Instagram altamente persuasivo:
+
+DADOS DO DEPOIMENTO:
+- Nome do cliente: [PREENCHA - pode usar só primeiro nome]
+- Produto/serviço adquirido: [PREENCHA]
+- Problema que o cliente tinha antes: [PREENCHA]
+- Depoimento original do cliente: [COLE O DEPOIMENTO AQUI]
+- Resultado obtido: [PREENCHA - mudança concreta na vida do cliente]
+- Tempo de uso: [PREENCHA - há quanto tempo é cliente]
+
+ESTRUTURA:
+- Inicie com uma pergunta que ressoe com a dor do público
+- Apresente o depoimento de forma envolvente
+- Destaque a transformação obtida
+- Conecte com os benefícios do produto
+- Chamada para ação específica
+- Hashtags focadas no nicho e geolocalização
+
+Tom: inspirador e genuíno
+Formato: narrativa com quebras de linha
+Tamanho: 100-150 palavras
+Inclua: aspas no depoimento para dar autenticidade</div>
+                <button class="copy-btn" onclick="copyPrompt(this)">Copiar Prompt</button>
+            </div>
+
+            <div class="prompt-card">
+                <div class="prompt-title"><span class="step-number">3</span>Post Educativo de Alto Valor (Autoridade)</div>
+                <div class="prompt-text">Atue como especialista em marketing de conteúdo educacional.
+
+Crie um post educativo que posicione minha marca como autoridade no assunto:
+
+TEMA E CONTEXTO:
+- Assunto principal: [PREENCHA - relacionado ao seu nicho]
+- Objetivo educacional: [PREENCHA - o que o público vai aprender]
+- Relação com meu produto/serviço: [PREENCHA - como isso conecta com o que vendo]
+- Público-alvo: [PREENCHA - quem vai se beneficiar]
+
+CONTEÚDO DESEJADO:
+- 5 dicas práticas e acionáveis
+- Cada dica deve ter título + explicação breve
+- Linguagem didática mas profissional
+- Evitar jargões técnicos desnecessários
+- Finalizar com convite para seguir o perfil
+
+REQUISITOS:
+- Numeração clara (1 a 5)
+- Cada dica: 1-2 frases
+- Introdução contextualizando o tema
+- Conclusão com próximo passo
+- 6-8 hashtags educativas + nicho
+- Tom: expert acessível
+
+Tamanho total: 120-160 palavras</div>
+                <button class="copy-btn" onclick="copyPrompt(this)">Copiar Prompt</button>
+            </div>
+
+            <div class="prompt-card">
+                <div class="prompt-title"><span class="step-number">4</span>Post de Promoção com Gatilho de Urgência</div>
+                <div class="prompt-text">Atue como especialista em copywriting persuasivo e gatilhos mentais.
+
+Crie um post promocional que maximize conversão usando escassez e urgência:
+
+DADOS DA PROMOÇÃO:
+- Produto/serviço em promoção: [PREENCHA]
+- Preço original: R$ [PREENCHA]
+- Preço promocional: R$ [PREENCHA]
+- Economia total: R$ [CALCULE]
+- Quantidade disponível: [PREENCHA ou "limitada"]
+- Prazo final: [DATA E HORA ESPECÍFICA]
+- Condições especiais: [PREENCHA - forma de pagamento, frete, etc.]
+- Bônus ou brinde: [PREENCHA ou "não há"]
+
+ELEMENTOS OBRIGATÓRIOS:
+- Gatilho de escassez (quantidade ou tempo limitado)
+- Destaque visual da economia/desconto
+- Justificativa da promoção (motivo real)
+- Instruções claras de como aproveitar
+- Senso de perda (FOMO)
+- Call to action urgente
+
+FORMATO:
+- Primeira linha: máximo impacto
+- Destaque numérico do desconto
+- Prazo em negrito conceitual
+- Instruções passo a passo
+- 5-7 hashtags promocionais
+
+Tom: urgente mas não agressivo
+Tamanho: 80-100 palavras</div>
+                <button class="copy-btn" onclick="copyPrompt(this)">Copiar Prompt</button>
+            </div>
+
+            <div class="prompt-card">
+                <div class="prompt-title"><span class="step-number">5</span>Post de Bastidores (Conexão Emocional)</div>
+                <div class="prompt-text">Atue como storyteller especializado em branding pessoal e conexão emocional.
+
+Crie um post de bastidores que humanize minha marca e crie conexão profunda:
+
+CONTEXTO DOS BASTIDORES:
+- O que será mostrado: [PREENCHA - processo, dia a dia, equipe, preparação]
+- Mensagem principal: [PREENCHA - qual valor ou princípio quer transmitir]
+- Curiosidade revelada: [PREENCHA - algo que o público não sabe]
+- Desafio superado: [PREENCHA - dificuldade que enfrentou]
+- Aprendizado compartilhado: [PREENCHA - lição que tirou]
+
+ESTRUTURA NARRATIVA:
+- Abertura: pergunta ou frase que gera curiosidade
+- Desenvolvimento: história dos bastidores
+- Revelação: curiosidade ou aprendizado
+- Conexão: como isso beneficia o cliente
+- Convite: engajamento (comentar, compartilhar experiência)
+
+ELEMENTOS:
+- Linguagem pessoal e autêntica (primeira pessoa)
+- Mostrar vulnerabilidade quando apropriado
+- Reforçar valores da marca
+- Tom conversacional
+- 6-8 hashtags (comunidade + nicho)
+
+Tamanho: 120-180 palavras
+Estilo: história com começo, meio e fim</div>
+                <button class="copy-btn" onclick="copyPrompt(this)">Copiar Prompt</button>
+            </div>
+        </div>
+
+        <div id="imagens" class="section">
+            <h2 class="section-title">
+                <div class="icon">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2z"></path>
+                        <circle cx="12" cy="13" r="4"></circle>
+                    </svg>
+                </div>
+                Prompts para Criar Imagens Profissionais
+            </h2>
+            
+            <div class="prompt-card">
+                <div class="prompt-title"><span class="step-number">1</span>Transformar Foto de Produto em Imagem Profissional</div>
+                <div class="prompt-text">Transforme essa foto em uma imagem de estética luxuosa, com acabamento profissional de estúdio. 
+
+A iluminação deve ser limpa, suave e bem controlada, como em uma foto feita por uma câmera Sony A7 IV com lente 85 mm f/1.4, destacando textura e nitidez em first details.
+
+O ângulo da captura deve ser frontal, mantendo máxima clareza das linhas e do design do produto. 
+
+O background deve transmitir o clima de uma [PREENCHA: ex: barbearia premium, loja moderna, ambiente clean], porém levemente desfocado para manter o objeto como ponto focal da composição.
+
+INSTRUÇÕES DE USO:
+1. Tire uma foto do seu produto com celular
+2. Faça upload da foto no ChatGPT ou Gemini
+3. Cole este prompt
+4. Personalize o tipo de ambiente no [PREENCHA]
+5. Gere a imagem profissional
+
+APLICAÇÕES:
+- Fotos para marketplace (Mercado Livre, Shopee)
+- Posts de lançamento no Instagram
+- Catálogo digital
+- Anúncios pagos</div>
+                <button class="copy-btn" onclick="copyPrompt(this)">Copiar Prompt</button>
+            </div>
+
+            <div class="prompt-card">
+                <div class="prompt-title"><span class="step-number">2</span>Produto em Cenário Luxuoso (Relógio/Acessórios)</div>
+                <div class="prompt-text">Crie uma imagem ultrarrealista de um [PRODUTO], mantendo o objeto centralizado no enquadramento. 
+
+O [PRODUTO] deve estar posicionado em uma caixa de veludo [COR], disposta ao centro da composição. 
+
+A iluminação precisa ser fotorealista, com sombras suaves e reflexos sutis no vidro/superfície do [PRODUTO], ressaltando seus contornos e detalhes.
+
+A estética da cena deve remeter a fotografias de produto capturadas com câmeras de alto nível, como uma Hasselblad 24 mm, entregando máxima nitidez e profundidade. 
+
+O fundo deve apresentar um campo de visão limpo e suave, com foco no interior da caixa e no [PRODUTO]. 
+
+A paleta de cores deve equilibrar tons neutros e elementos vibrantes que realcem os detalhes contrastantes do objeto.
+
+PREENCHA:
+- [PRODUTO]: ex: relógio de pulso dourado, colar de prata, óculos de sol
+- [COR]: ex: cinza, preta, azul-marinho
+
+IDEAL PARA:
+- Joias e semijoias
+- Relógios
+- Óculos
+- Acessórios premium</div>
+                <button class="copy-btn" onclick="copyPrompt(this)">Copiar Prompt</button>
+            </div>
+
+            <div class="prompt-card">
+                <div class="prompt-title"><span class="step-number">3</span>Ensaio Fotográfico de Moda com Modelo</div>
+                <div class="prompt-text">Crie uma imagem em estilo de ensaio fotográfico profissional, mostrando uma modelo vestindo exatamente a peça de roupa da referência.
+
+DESCRIÇÃO DA PEÇA:
+- Tipo: [PREENCHA: blusa, vestido, calça, etc.]
+- Cor: [PREENCHA: ex: amarelo-claro, azul royal, preto]
+- Tecido: [PREENCHA: ex: leve com textura suave, jeans, malha]
+- Detalhes: [PREENCHA: ex: gola com abertura estilo lapela, mangas curtas soltas, botões frontais médios]
+- Caimento: [PREENCHA: ex: reto na cintura, ajustado, oversized]
+
+A peça deve ser idêntica à descrição, com todos os detalhes visíveis.
+
+A modelo deve ser ultrarrealista, com aparência natural, pele iluminada e postura elegante. 
+
+Use orientação vertical em estética de catálogo de moda premium. 
+
+O background deve ser claro, minimalista e neutro, destacando a roupa sem distrações. 
+
+A iluminação deve realçar a textura do tecido, a cor e os detalhes da peça. 
+
+O ângulo da câmera deve ser em plano médio ou plano americano, mostrando a peça por completo, seu caimento e sua modelagem. 
+
+A pose da modelo deve ser leve e natural, com braços relaxados, transmitindo conforto e estilo. 
+
+A peça deve aparecer centralizada na composição, com total fidelidade ao design original. 
+
+A imagem deve ter aparência editorial, acabamento de alta definição e estilo de loja de moda profissional.
+
+QUANDO USAR:
+- Vender roupas sem precisar contratar modelo
+- Mostrar como a peça fica vestida
+- Criar catálogo de moda
+- Posts de Instagram mais atrativos</div>
+                <button class="copy-btn" onclick="copyPrompt(this)">Copiar Prompt</button>
+            </div>
+
+            <div class="prompt-card">
+                <div class="prompt-title"><span class="step-number">4</span>Ensaio Fotográfico Profissional para E-commerce</div>
+                <div class="prompt-text">Crie uma imagem em estilo de ensaio fotográfico profissional, mostrando uma modelo vestindo a peça de roupa exatamente igual à referência.
+
+A estética deve ser de catálogo de moda premium, com acabamento editorial e aparência realista.
+
+A modelo deve ser ultrarrealista, com aparência natural, postura elegante e expressão suave.
+
+Use orientação vertical, adequada para redes sociais e vitrines digitais.
+
+O background deve ser claro, limpo e minimalista, sem elementos que desviem a atenção da roupa.
+
+ESTÉTICA GERAL:
+Visual clean, sofisticado e profissional, com foco total no vestuário.
+Sensação de loja de moda contemporânea, com imagem equilibrada e refinada.
+
+DETALHES DA ESTÉTICA DE CÂMERA (8K):
+
+Foco:
+Foco nítido na roupa, com profundidade de campo rasa e fundo levemente desfocado para destacar a peça.
+
+Resolução e detalhes:
+Nível de detalhe extremo, capturando textura do tecido, costuras, botões, caimento e acabamento.
+
+Iluminação:
+Iluminação profissional de estúdio, realçando a cor real da peça, a textura do tecido e criando sombras suaves e bem definidas.
+
+DETALHES DA POSE PROFISSIONAL:
+
+Posição do corpo:
+Modelo de frente ou levemente de lado, com postura alinhada para valorizar o caimento da roupa.
+
+Posição dos braços:
+Braços relaxados ao lado do corpo, levemente dobrados ou posicionados de forma natural, sem esconder a peça.
+
+Interação:
+A modelo pode tocar levemente a roupa ou manter postura neutra, transmitindo conforto, elegância e naturalidade.
+
+ENQUADRAMENTO DA CÂMERA:
+Plano médio ou plano americano, permitindo visualizar a peça por completo, com a roupa centralizada na composição.
+
+A imagem final deve transmitir qualidade premium, profissionalismo e desejo de compra, com estética consistente com lojas de moda física e online.
+
+PERSONALIZE ANTES DE USAR:
+Descreva sua peça após este prompt ou anexe foto de referência.</div>
+                <button class="copy-btn" onclick="copyPrompt(this)">Copiar Prompt</button>
+            </div>
+
+            <div class="tip-box">
+                <div class="tip-title">Dicas para Melhores Imagens:</div>
+                <p style="font-size: 16pt; line-height: 1.8;">
+                    <strong>1.</strong> Seja específico nas cores - use nomes exatos (azul royal, vermelho cereja)<br>
+                    <strong>2.</strong> Descreva texturas - liso, áspero, brilhante, fosco<br>
+                    <strong>3.</strong> Se não gostar do resultado, peça ajustes específicos: "deixe a iluminação mais suave" ou "mude o fundo para branco puro"<br>
+                    <strong>4.</strong> Você pode anexar uma foto de referência junto com o prompt<br>
+                    <strong>5.</strong> Teste diferentes estilos até encontrar o ideal para sua marca
+                </p>
+            </div>
+        </div>
+
+        <div id="vendas" class="section">
+            <h2 class="section-title">
+                <div class="icon">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <rect x="2" y="5" width="20" height="14" rx="2"></rect>
+                        <line x1="2" y1="10" x2="22" y2="10"></line>
+                    </svg>
+                </div>
+                Prompts para Textos de Vendas de Alto Impacto
+            </h2>
+            
+            <div class="prompt-card">
+                <div class="prompt-title"><span class="step-number">6</span>Mensagem de Vendas para WhatsApp (Conversão Direta)</div>
+                <div class="prompt-text">Atue como especialista em vendas por mensagens e copywriting conversacional.
+
+Crie uma mensagem de vendas para WhatsApp otimizada para conversão:
+
+DADOS DO PRODUTO/SERVIÇO:
+- Nome: [PREENCHA]
+- Principal dor que resolve: [PREENCHA - problema específico do cliente]
+- Benefício único: [PREENCHA - o que só você oferece]
+- Oferta especial: [PREENCHA - desconto, brinde, condição especial]
+- Prazo da oferta: [PREENCHA]
+- Público-alvo: [PREENCHA - para quem é ideal]
+
+DADOS DO RELACIONAMENTO:
+- Cliente é: [novo / já comprou antes / prospects qualificados]
+- Contexto do contato: [PREENCHA - por que está enviando agora]
+
+ESTRUTURA OBRIGATÓRIA:
+1. Saudação personalizada
+2. Conexão imediata (referência à dor/necessidade)
+3. Apresentação breve da solução
+4. Destaque da oferta especial
+5. Prova social rápida (se houver)
+6. Chamada para ação clara
+7. Criação de urgência sutil
+8. Pergunta final que incentive resposta
+
+FORMATO:
+- Máximo 10 linhas
+- Parágrafos curtos (2-3 linhas cada)
+- Uso moderado de emojis (1-2 no máximo)
+- Tom: amigável e consultivo
+- Evitar: excesso de pontuação (!!!, ???)
+
+A mensagem deve parecer pessoal, não automatizada.</div>
+                <button class="copy-btn" onclick="copyPrompt(this)">Copiar Prompt</button>
+            </div>
+
+            <div class="prompt-card">
+                <div class="prompt-title"><span class="step-number">7</span>Sequência Completa de Stories de Vendas</div>
+                <div class="prompt-text">Atue como estrategista de vendas em Stories do Instagram.
+
+Crie uma sequência estratégica de 7 stories para vender:
+
+INFORMAÇÕES DO PRODUTO:
+- Produto/serviço: [PREENCHA]
+- Preço: [PREENCHA]
+- 3 benefícios principais: [PREENCHA]
+- Prova social disponível: [PREENCHA - depoimentos, número de clientes, etc.]
+- Oferta especial: [PREENCHA]
+- Prazo/escassez: [PREENCHA]
+
+ESTRUTURA DOS 7 STORIES:
+
+Story 1 - GANCHO:
+[Objetivo: parar o scroll]
+[Elemento: pergunta provocativa ou afirmação polêmica]
+
+Story 2 - PROBLEMA:
+[Objetivo: identificar a dor]
+[Mostrar o problema que o público enfrenta]
+
+Story 3 - AGRAVAMENTO:
+[Objetivo: intensificar a dor]
+[O que acontece se não resolver o problema]
+
+Story 4 - SOLUÇÃO:
+[Objetivo: apresentar seu produto]
+[Como seu produto resolve especificamente]
+
+Story 5 - PROVA:
+[Objetivo: gerar credibilidade]
+[Depoimento, resultado, número de clientes]
+
+Story 6 - OFERTA:
+[Objetivo: apresentar condições especiais]
+[Detalhes da promoção/oferta limitada]
+
+Story 7 - AÇÃO:
+[Objetivo: converter]
+[Call to action forte + instruções claras]
+
+PARA CADA STORY FORNEÇA:
+- Texto principal (máximo 15 palavras)
+- Texto secundário (se necessário)
+- Sugestão de visual/elemento gráfico
+- Elemento interativo (enquete, quiz, caixinha, conta countdown)
+- Transição para o próximo story
+
+Tom: envolvente e conversacional
+Linguagem: direta e sem enrolação</div>
+                <button class="copy-btn" onclick="copyPrompt(this)">Copiar Prompt</button>
+            </div>
+
+            <div class="prompt-card">
+                <div class="prompt-title"><span class="step-number">8</span>Descrição Otimizada para Mercado Livre</div>
+                <div class="prompt-text">Você é um copywriter especialista em e-commerce e marketplaces, com foco em maximizar cliques e conversões. 
+
+Crie uma descrição de anúncio para o Mercado Livre do meu produto: [NOME DO PRODUTO].
+
+INFORMAÇÕES DO PRODUTO:
+- Nome completo: [PREENCHA]
+- Categoria: [PREENCHA: ex: garrafa térmica, tênis esportivo, bolsa feminina]
+- Principais benefícios: [PREENCHA: ex: mantém temperatura por 24h, confortável para corrida]
+- Diferenciais técnicos: [PREENCHA: ex: aço inox, tecnologia anti-vazamento]
+- Capacidade/tamanho: [PREENCHA]
+- Cor/modelo: [PREENCHA]
+
+PÚBLICO-ALVO:
+[PREENCHA: ex: mulheres premium, jovens blogueiras fitness, pessoas que frequentam academia, mães, profissionais]
+
+CENÁRIOS DE USO:
+[PREENCHA: ex: academia, praia, escritório, dia a dia, viagens]
+
+INSTRUÇÕES:
+
+1. Destaque os principais benefícios e diferenciais técnicos logo no início
+
+2. Utilize palavras-chave de alto volume de busca para SEO interno do Mercado Livre relacionadas ao produto
+
+3. Tenha tom aspiracional. Fale diretamente com o público-alvo, mostrando cenários de uso
+
+4. Use gatilhos de vendas de forma suave e natural:
+   - Escassez: "Estoque limitado. Garanta o seu."
+   - Urgência: "Oferta válida até hoje à meia-noite."
+   - Prova social: "Mais de 500 clientes satisfeitos."
+   - Garantia: "Satisfação garantida ou seu dinheiro de volta."
+
+5. Mantenha estilo comercial profissional, com leve toque de urgência e confiança, sem parecer agressivo
+
+6. Estruture o texto nesta ordem:
+   a) Parágrafo de abertura com os principais benefícios
+   b) Características técnicas (em tópicos)
+   c) Conteúdo da embalagem
+   d) Garantia e política de troca
+
+FORMATO:
+- Use tópicos para facilitar leitura
+- Mantenha parágrafos curtos
+- Destaque informações importantes
+- Linguagem persuasiva mas honesta
+
+O texto deve fazer o cliente sentir que precisa comprar AGORA, mostrando valor real do produto.</div>
+                <button class="copy-btn" onclick="copyPrompt(this)">Copiar Prompt</button>
+                
+                <div class="example" style="margin-top: 15px;">
+                    <strong>Exemplo preenchido para Garrafa Térmica:</strong><br><br>
+                    <em>- Nome: Garrafa de água térmica 750ml preta<br>
+                    - Categoria: garrafa térmica<br>
+                    - Benefícios: mantém temperatura por 24h, não vaza, fácil de carregar<br>
+                    - Diferenciais: aço inox dupla camada, tampa hermética, livre de BPA<br>
+                    - Capacidade: 750ml<br>
+                    - Cor: Preta com acabamento fosco<br>
+                    - Público: mulheres premium, jovens blogueiras fitness, pessoas que frequentam academia<br>
+                    - Cenários: academia, praia, escritório, trilhas</em>
+                </div>
+            </div>
+
+            <div class="prompt-card">
+                <div class="prompt-title"><span class="step-number">9</span>Script de Vídeo de Vendas (Reels/TikTok)</div>
+                <div class="prompt-text">Atue como roteirista de vídeos virais de vendas para redes sociais.
+
+Crie um roteiro completo para vídeo de vendas de 30-60 segundos:
+
+DADOS DO PRODUTO:
+- Produto/serviço: [PREENCHA]
+- Público-alvo: [PREENCHA]
+- Principal objeção do cliente: [PREENCHA - "é caro", "não tenho tempo", etc.]
+- Resultado tangível: [PREENCHA - o que o cliente alcança]
+- Diferencial: [PREENCHA]
+
+FORMATO DO ROTEIRO:
+
+SEGUNDOS 0-3 (HOOK):
+[Frase ou ação que prende nos primeiros 3 segundos]
+[Visual sugerido:]
+[Ação na tela:]
+
+SEGUNDOS 4-15 (PROBLEMA):
+[Apresentação do problema de forma relatable]
+[Visual sugerido:]
+[Texto na tela:]
+
+SEGUNDOS 16-35 (SOLUÇÃO):
+[Demonstração do produto resolvendo]
+[Visual sugerido:]
+[Transições:]
+
+SEGUNDOS 36-50 (BENEFÍCIO):
+[Resultado que o cliente terá]
+[Visual sugerido:]
+
+SEGUNDOS 51-60 (CTA):
+[Chamada para ação clara]
+[Visual sugerido:]
+[Texto final na tela:]
+
+ELEMENTOS ADICIONAIS:
+- Sugestão de música/trilha
+- Tipo de corte/edição (jump cuts, transições suaves, etc.)
+- Legendas principais
+- Hashtags recomendadas (8-10)
+
+Tom: dinâmico e autêntico
+Estilo: educativo com entretenimento</div>
+                <button class="copy-btn" onclick="copyPrompt(this)">Copiar Prompt</button>
+            </div>
+        </div>
+
+        <div id="atendimento" class="section">
+            <h2 class="section-title">
+                <div class="icon">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"></path>
+                    </svg>
+                </div>
+                Prompts para Atendimento e Relacionamento
+            </h2>
+            
+            <div class="prompt-card">
+                <div class="prompt-title"><span class="step-number">10</span>Manual de Respostas para Perguntas Frequentes</div>
+                <div class="prompt-text">Atue como especialista em atendimento ao cliente e comunicação empresarial.
+
+Crie respostas profissionais e humanizadas para as perguntas mais comuns:
+
+INFORMAÇÕES DO NEGÓCIO:
+- Tipo de negócio: [PREENCHA]
+- Horário de funcionamento: [PREENCHA]
+- Formas de pagamento: [PREENCHA]
+- Prazo de entrega/atendimento: [PREENCHA]
+- Área de cobertura: [PREENCHA]
+- Política de troca/cancelamento: [PREENCHA]
+
+PERGUNTAS FREQUENTES (liste 5-8):
+1. [PREENCHA - ex: "Qual o prazo de entrega?"]
+2. [PREENCHA]
+3. [PREENCHA]
+4. [PREENCHA]
+5. [PREENCHA]
+
+PARA CADA RESPOSTA, FORNEÇA:
+- Versão para WhatsApp (mais informal)
+- Versão para DM Instagram (média formalidade)
+- Versão para e-mail (mais formal)
+
+ESTRUTURA DE CADA RESPOSTA:
+- Saudação apropriada
+- Resposta direta à pergunta
+- Informação complementar relevante
+- Abertura para dúvidas adicionais
+- Fechamento cordial
+
+REQUISITOS:
+- Tom: profissional mas acolhedor
+- Clareza: informação completa sem enrolação
+- Tamanho: 3-5 linhas por resposta
+- Incluir: próximo passo quando aplicável
+- Personalização: usar nome do cliente quando disponível</div>
+                <button class="copy-btn" onclick="copyPrompt(this)">Copiar Prompt</button>
+            </div>
+
+            <div class="prompt-card">
+                <div class="prompt-title"><span class="step-number">11</span>Estratégia de Pós-Venda e Fidelização</div>
+                <div class="prompt-text">Atue como especialista em customer success e fidelização de clientes.
+
+Crie uma sequência de mensagens de pós-venda para maximizar satisfação e recompra:
+
+CONTEXTO:
+- Produto/serviço vendido: [PREENCHA]
+- Tempo médio de uso/consumo: [PREENCHA]
+- Objetivo: [fidelizar / pedir avaliação / vender novamente / indicação]
+
+CRIE 3 MENSAGENS:
+
+MENSAGEM 1 - CONFIRMAÇÃO/AGRADECIMENTO (enviar logo após a compra):
+Momento: [quando enviar]
+Objetivo: [o que busca]
+Canal: [WhatsApp/e-mail/DM]
+Conteúdo:
+[Estrutura: agradecimento + confirmação + expectativa + instrução]
+
+MENSAGEM 2 - ACOMPANHAMENTO (enviar durante o uso):
+Momento: [quando enviar - ex: 3 dias após entrega]
+Objetivo: [verificar satisfação + estar disponível]
+Canal: [preferencial]
+Conteúdo:
+[Estrutura: check-in + pergunta aberta + oferta de suporte]
+
+MENSAGEM 3 - FIDELIZAÇÃO (enviar após uso completo):
+Momento: [quando enviar]
+Objetivo: [recompra / avaliação / indicação]
+Canal: [preferencial]
+Conteúdo:
+[Estrutura: relembrar experiência + incentivo específico + facilitação da ação]
+
+PARA CADA MENSAGEM INCLUA:
+- Tom apropriado ao momento
+- Personalização possível
+- Call to action específico
+- Facilidade de resposta (sim/não, link direto)
+
+Adicione também:
+- Sugestão de incentivo (desconto próxima compra, brinde por indicação)
+- Timing ideal de envio
+- Métrica de sucesso a acompanhar</div>
+                <button class="copy-btn" onclick="copyPrompt(this)">Copiar Prompt</button>
+            </div>
+        </div>
+
+        <div class="section">
+            <h2 class="section-title">
+                <div class="icon">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path>
+                        <polyline points="22 4 12 14.01 9 11.01"></polyline>
+                    </svg>
+                </div>
+                Boas Práticas e Dicas Profissionais
+            </h2>
+            
+            <div class="tip-box">
+                <div class="tip-title">Sempre faça:</div>
+                <p style="font-size: 16pt; line-height: 1.8;">
+                    <strong>1.</strong> Personalize cada prompt com dados reais do seu negócio<br>
+                    <strong>2.</strong> Revise e adapte o conteúdo gerado pela IA<br>
+                    <strong>3.</strong> Teste diferentes versões do mesmo prompt<br>
+                    <strong>4.</strong> Mantenha um arquivo com os prompts que deram melhor resultado<br>
+                    <strong>5.</strong> Ajuste a linguagem para refletir a voz da sua marca<br>
+                    <strong>6.</strong> Verifique todas as informações (preços, prazos, contatos)
+                </p>
+            </div>
+
+            <div class="tip-box" style="background: #FFFFFF; border-color: #092040;">
+                <div class="tip-title">Nunca faça:</div>
+                <p style="font-size: 16pt; line-height: 1.8;">
+                    <strong>1.</strong> Copiar e publicar sem revisar o conteúdo<br>
+                    <strong>2.</strong> Usar textos genéricos sem personalização<br>
+                    <strong>3.</strong> Fazer promessas que não pode cumprir<br>
+                    <strong>4.</strong> Publicar com informações desatualizadas<br>
+                    <strong>5.</strong> Ignorar o feedback dos clientes nos posts<br>
+                    <strong>6.</strong> Usar a mesma estrutura repetidamente
+                </p>
+            </div>
+
+            <div class="example">
+                <strong style="font-family: 'Montserrat', sans-serif; font-size: 18pt;">Como melhorar os resultados:</strong><br><br>
+                <p style="font-size: 16pt; line-height: 1.9;">
+                <strong>Seja específico:</strong> Quanto mais detalhes você der no prompt, melhor será o resultado.<br><br>
+                <strong>Itere:</strong> Se o primeiro resultado não foi perfeito, peça à IA para ajustar aspectos específicos.<br><br>
+                <strong>Combine ferramentas:</strong> Use ChatGPT para texto e Gemini para pesquisa de tendências.<br><br>
+                <strong>Teste A/B:</strong> Crie duas versões e veja qual performa melhor.<br><br>
+                <strong>Aprenda com dados:</strong> Acompanhe quais posts geram mais engajamento e vendas.
+                </p>
+            </div>
+        </div>
+
+        <div class="footer">
+            <img src="https://lh3.googleusercontent.com/d/1x5sNkC9vd7CI78y0xdkWvgoadxPEMcIf=w800" 
+                 alt="Prospera Rio" 
+                 style="max-width: 200px; margin-bottom: 20px;">
+            <h2 style="font-family: 'Montserrat', sans-serif; color: #092040; margin-bottom: 10px;">Prospera Rio</h2>
+            <p style="font-family: 'Open Sans', sans-serif; font-size: 16pt; color: #00B7D7; margin-bottom: 10px;">Maré · Jacarezinho</p>
+            <p style="font-family: 'Montserrat', sans-serif; font-size: 18pt; color: #092040; margin-top: 15px;">Transformando negócios com tecnologia</p>
+            <p style="font-family: 'Open Sans', sans-serif; font-size: 16pt; color: #00B7D7; margin-top: 15px;">Trabalhe 2 horas e produza como se fossem 10. A IA organiza, você decide.</p>
+        </div>
+    </div>
+
+    <script>
+        function copyPrompt(button) {
+            const promptText = button.previousElementSibling.textContent;
+            navigator.clipboard.writeText(promptText).then(() => {
+                const originalText = button.textContent;
+                button.textContent = 'Copiado com sucesso';
+                button.style.background = '#00B7D7';
+                button.style.color = '#FFFFFF';
+                setTimeout(() => {
+                    button.textContent = originalText;
+                    button.style.background = '#ECC203';
+                    button.style.color = '#021738';
+                }, 2000);
+            });
+        }
+
+        function scrollToSection(sectionId) {
+            const element = document.getElementById(sectionId);
+            element.scrollIntoView({ behavior: 'smooth', block: 'start' });
+        }
+    </script>
+</body>
+</html>
